@@ -25,6 +25,13 @@
   font-size: 2rem;
 }
 
+.description,
+.punchline {
+  font: 400 16px/24px Roboto, sans-serif;
+  letter-spacing: 0.03125em;
+  margin: 0 0 16px;
+}
+
 .punchline {
   color: var(--primary-text-color);
 }
@@ -70,7 +77,9 @@
 }
 
 .title {
+  font-size: 24px;
   font-weight: bolder;
+  letter-spacing: normal;
   margin: 0;
 }
 
@@ -123,6 +132,11 @@
 }
 
 @media (min-width: 1024px) {
+  .description {
+    line-height: 28px;
+    letter-spacing: 0.009375em;
+  }
+
   .navigation {
     display: block;
   }
@@ -198,6 +212,8 @@
 .project-title {
   font-size: 1.5rem;
   font-weight: bold;
+  line-height: 32px;
+  letter-spacing: 0.0125em;
   color: var(--secondary-text-color);
   margin-top: 0;
   margin-bottom: 10px;

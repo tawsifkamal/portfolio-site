@@ -1,8 +1,6 @@
 <div class="container">
 
-  @if(screen.isSmall) {
-  <h1 class="title">Experience</h1>
-  }
+  <h2 class="title" [class.cdk-visually-hidden]="!screen.isSmall">Experience</h2>
   @for (workExperience of workExperiences; track $index) {
   <app-work-experience-card [workExperience]="workExperience" />
   }
