@@ -150,6 +150,13 @@
     top: 10%; /* Adjust this value as needed, 0 will stick it to the top */
   }
 
+  @media (height < 800px) {
+    .left-section {
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+  }
+
   .right-section {
     align-self: flex-end;
     flex: 1;
