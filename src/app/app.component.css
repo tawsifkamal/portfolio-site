@@ -189,7 +189,7 @@
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-a.project-card:hover {
+.project-card:hover {
   transform: translateY(-5px);
   border-color: var(--tertiary-text-color); /* Highlight color on hover */
   box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);

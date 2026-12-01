@@ -91,22 +91,6 @@ export class AppComponent implements AfterViewInit {
     follower.style.background = `radial-gradient(600px at ${e.clientX}px ${e.clientY}px, rgba(29, 78, 216, 0.15), transparent 80%)`;
   }
 
-  readonly featuredProjects: { name: string; description: string; link?: string }[] = [
-    {
-      name: 'DevBox CLI',
-      description: 'An AI-powered CLI that provisions cloud VMs and runs coding agents',
-    },
-    {
-      name: 'LLM Orchestrator',
-      description: 'Kubernetes-based framework for deploying LLM pipelines',
-    },
-    {
-      name: 'Portfolio Site',
-      description: 'Angular portfolio with automated deployments',
-      link: 'https://github.com/tawsifkamal/portfolio-site',
-    },
-  ];
-
   articles: Article[] = [
     {
       name: 'An Intuitive Approach To Linear Regression',

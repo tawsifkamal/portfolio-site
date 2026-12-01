@@ -47,22 +47,11 @@
     <div class="projects-section" id="PROJECTS">
       <h1 class="title">Projects</h1>
       <div class="project-cards-container">
-        @for (project of featuredProjects; track project.name) {
-        <ng-template #projectContent>
-          <h2 class="project-title">{{ project.name }}</h2>
-          <p class="project-description">{{ project.description }}</p>
-        </ng-template>
-        @if (project.link) {
-        <a class="project-card" [href]="project.link" target="_blank">
-          <ng-container *ngTemplateOutlet="projectContent" />
+        <a class="project-card" href="https://github.com/tawsifkamal/portfolio-site" target="_blank">
+          <h2 class="project-title">Portfolio Site</h2>
+          <p class="project-description">Angular portfolio with automated deployments</p>
           <span class="project-link">View Project &#8594;</span>
         </a>
-        } @else {
-        <article class="project-card">
-          <ng-container *ngTemplateOutlet="projectContent" />
-        </article>
-        }
-        }
       </div>
     </div>
 

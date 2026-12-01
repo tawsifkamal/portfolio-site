@@ -27,20 +27,16 @@ describe('AppComponent', () => {
     expect(compiled.querySelector('h1')?.textContent).toContain('Tawsif Kamal');
   });
 
-  it('only links featured projects with a destination', () => {
+  it('shows only the linked Portfolio Site project', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
 
-    expect(Array.from(compiled.querySelectorAll('article.project-card h2'), (heading) =>
-      heading.textContent?.trim()
-    )).toEqual(['DevBox CLI', 'LLM Orchestrator']);
-    expect(compiled.querySelector('article.project-card .project-link, article.project-card a')).toBeNull();
-
-    const links = compiled.querySelectorAll('a.project-card');
-    expect(links.length).toBe(1);
-    expect(links[0].getAttribute('href')).toBe('https://github.com/tawsifkamal/portfolio-site');
-    expect(links[0].querySelector('.project-link')?.textContent).toContain('View Project');
+    const cards = compiled.querySelectorAll('#PROJECTS .project-card');
+    expect(cards.length).toBe(1);
+    expect(cards[0].matches('a[href="https://github.com/tawsifkamal/portfolio-site"]')).toBe(true);
+    expect(cards[0].querySelector('h2')?.textContent).toBe('Portfolio Site');
+    expect(cards[0].querySelector('.project-link')?.textContent).toContain('View Project');
   });
 
   it('names social links and provides an alternative for the profile photo', () => {

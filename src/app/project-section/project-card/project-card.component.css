@@ -5,13 +5,13 @@
   border-radius: 10px;
 }
 
-a .container:hover {
+.container:hover {
   cursor: pointer;
   box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.25);
   background-color: rgba(26, 48, 73, 0.1);
 }
 
-a .container:hover .project-name {
+.container:hover .project-name {
   color: var(--tertiary-text-color);
 }
 
@@ -20,7 +20,7 @@ a .container:hover .project-name {
   gap: 0.4em;
 }
 
-a .container:hover .icon {
+.container:hover .icon {
   width: 25px;
 }
 
