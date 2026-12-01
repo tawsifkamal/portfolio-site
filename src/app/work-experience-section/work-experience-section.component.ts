@@ -21,17 +21,17 @@ export class WorkExperienceSectionComponent {
       company: 'IBM Consulting',
       logoSrc: 'assets/images/ibmLogo.svg',
       description:
-        'Creating a cloud agnostic and open-source LLMOps infrastructure framework using Kubernetes that will allow LLM developers to create end-to-end projects on our platform through Kubeflow, MLFlow, Langserve, Graphana and more.',
+        'Creating a cloud agnostic and open-source LLMOps infrastructure framework using Kubernetes that will allow LLM developers to create end-to-end projects on our platform through Kubeflow, MLflow, LangServe, Grafana and more.',
       skills: [
         'Kubernetes',
         'Python',
-        'Langchain',
-        'Langserve',
+        'LangChain',
+        'LangServe',
         'Kubeflow',
-        'MLFLow',
-        'GO-CD',
+        'MLflow',
+        'GoCD',
         'Azure',
-        'Graphana'
+        'Grafana'
       ],
     },
     {
@@ -40,11 +40,11 @@ export class WorkExperienceSectionComponent {
       company: 'IBM Consulting',
       logoSrc: 'assets/images/ibmLogo.svg',
       description:
-        'Created a multi-step LLM Agent that is able to answer questions for the client combining information from several pdf files and excel files. Additionally worked on developing code conversion LLM agents on converting legacy Java Struts2 code to Springboot.',
+        'Created a multi-step LLM Agent that is able to answer questions for the client combining information from several PDF files and Excel files. Additionally worked on developing code conversion LLM agents on converting legacy Java Struts 2 code to Spring Boot.',
       skills: [
         'Python',
-        'Langchain',
-        'Langgraph',
+        'LangChain',
+        'LangGraph',
         'LLMs',
         'Google Vertex AI',
       ],
@@ -68,10 +68,10 @@ export class WorkExperienceSectionComponent {
         'Led a team of 4 developers, 2 designers alongside a product manager to create an app for the non-profit Southface making it easy to search, filter and compile sustainable building standards.',
       skills: [
         'Next.js',
-        'ChakraUI',
+        'Chakra UI',
         'MongoDB',
         'Azure Blob Storage',
-        'Javascript',
+        'JavaScript',
       ],
     },
 
@@ -81,15 +81,15 @@ export class WorkExperienceSectionComponent {
       company: 'NCR Corporation',
       logoSrc: 'assets/images/ncrLogo.png',
       description:
-        "Developed a frontend settings page for NCR's new Point-of-Sale software for restaurants through React.js. Also implemented Apple Pay, Google Pay and PayPal in the backend of the software using Nest.js and FreedomPay APIs.",
+        "Developed a frontend settings page for NCR's new Point-of-Sale software for restaurants through React.js. Also implemented Apple Pay, Google Pay and PayPal in the backend of the software using NestJS and FreedomPay APIs.",
       skills: [
         'React.js',
         'Node.js',
-        'Nest.js',
-        'RestAPIs',
+        'NestJS',
+        'REST APIs',
         'GraphQL',
         'Redux',
-        'Typescript',
+        'TypeScript',
       ],
     },
   ];
