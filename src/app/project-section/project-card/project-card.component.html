@@ -6,9 +6,9 @@
   <div class="container">
     <div class="left-section">
       <div class="img-wrapper">
-        <img [src]="project.imageUrl" />
+        <img [src]="project.imageUrl" [alt]="project.name + ' preview'" />
         @if (project.linkIconSrc && !screen.isLarge) {
-        <img class="icon" [src]="project.linkIconSrc" />
+        <img class="icon" [src]="project.linkIconSrc" alt="" />
         }
       </div>
     </div>
@@ -21,7 +21,7 @@
           }
         </p>
         @if (project.linkIconSrc && screen.isLarge) {
-        <img class="icon" [src]="project.linkIconSrc" />
+        <img class="icon" [src]="project.linkIconSrc" alt="" />
         }
       </div>
 

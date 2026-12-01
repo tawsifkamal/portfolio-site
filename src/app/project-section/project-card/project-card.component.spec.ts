@@ -27,4 +27,13 @@ describe('ProjectCardComponent', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('renders the link icon when there is a destination', () => {
+    component.project = { ...component.project, linkIconSrc: 'icon.png' };
+    fixture.detectChanges();
+    const card = fixture.nativeElement as HTMLElement;
+    expect(card.querySelector('a')?.getAttribute('href')).toBe('http://test.com');
+    expect(card.querySelector('.img-wrapper img')?.getAttribute('alt')).toBe('Test Project preview');
+    expect(card.querySelector('a .icon')?.getAttribute('alt')).toBe('');
+  });
 });
