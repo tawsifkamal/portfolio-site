@@ -12,7 +12,15 @@
       Fullstack developer interested in Reinforcement Learning
     </h4>
 
-    <img class="profile-image" src="assets/images/profile.jpeg" />
+    <picture>
+      <source type="image/avif" srcset="assets/images/profile-250.avif 250w, assets/images/profile-500.avif 500w"
+        sizes="250px" />
+      <source type="image/webp" srcset="assets/images/profile-250.webp 250w, assets/images/profile-500.webp 500w"
+        sizes="250px" />
+      <img class="profile-image" src="assets/images/profile-250.jpeg"
+        srcset="assets/images/profile-250.jpeg 250w, assets/images/profile-500.jpeg 500w" sizes="250px"
+        width="250" height="300" alt="Portrait of Tawsif Kamal" fetchpriority="high" />
+    </picture>
     <app-navigation [selectedItem]="currentSection" (sectionChangeEvent)="navigateToSection($event)"
       class="navigation" />
 
