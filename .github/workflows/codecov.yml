@@ -1,11 +1,13 @@
-name: Run tests and upload coverage
+name: Build and test
 
-on: 
-  push
+on:
+  push:
+    branches: [main]
+  pull_request:
 
 jobs:
   test:
-    name: Run tests and collect coverage
+    name: Build and test
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -15,9 +17,14 @@ jobs:
 
       - name: Set up Node
         uses: actions/setup-node@v4
+        with:
+          node-version: '20'
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
 
       - name: Run tests
         run: npx jest --coverage
@@ -26,3 +33,4 @@ jobs:
         uses: codecov/codecov-action@v5
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
+          fail_ci_if_error: false
