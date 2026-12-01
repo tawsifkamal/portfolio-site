@@ -1,26 +1,32 @@
-<div class="menu">
-  <div
+<nav class="menu" aria-label="Portfolio sections">
+  <button
+    type="button"
     class="menu-item"
     [ngClass]="{ selected: selectedItem === 'ABOUT' }"
+    [attr.aria-current]="selectedItem === 'ABOUT' ? 'location' : null"
     (click)="selectItem('ABOUT')"
   >
     <span class="menu-line"></span>
     <span class="menu-text">ABOUT</span>
-  </div>
-  <div
+  </button>
+  <button
+    type="button"
     class="menu-item"
     [ngClass]="{ selected: selectedItem === 'EXPERIENCE' }"
+    [attr.aria-current]="selectedItem === 'EXPERIENCE' ? 'location' : null"
     (click)="selectItem('EXPERIENCE')"
   >
     <span class="menu-line"></span>
     <span class="menu-text">EXPERIENCE</span>
-  </div>
-  <div
+  </button>
+  <button
+    type="button"
     class="menu-item"
     [ngClass]="{ selected: selectedItem === 'PROJECTS' }"
+    [attr.aria-current]="selectedItem === 'PROJECTS' ? 'location' : null"
     (click)="selectItem('PROJECTS')"
   >
     <span class="menu-line"></span>
     <span class="menu-text">PROJECTS</span>
-  </div>
-</div>
+  </button>
+</nav>

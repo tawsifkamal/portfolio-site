@@ -7,6 +7,7 @@
     @if (screen.isLarge) {
     <img
       [src]="workExperience.logoSrc"
+      [alt]="workExperience.company + ' logo'"
       class="logo"
       [ngStyle]="
         workExperience.additionalInfo && screen.isLarge
@@ -22,7 +23,7 @@
         @if (screen.isSmall || screen.isMedium) {
         <div class="role-and-company-section">
           <p>{{ workExperience.company }}</p>
-          <img [src]="workExperience.logoSrc" class="logo" />
+          <img [src]="workExperience.logoSrc" [alt]="workExperience.company + ' logo'" class="logo" />
         </div>
 
         <p class="role">{{ workExperience.role }}</p>
@@ -31,10 +32,11 @@
         <span>{{ workExperience.role }}</span>
         <span class="dot"></span>
         <span>{{ workExperience.company }}</span>
+        }
 
         @if (workExperience.additionalInfo) {
         <p class="additional-info">{{ workExperience.additionalInfo }}</p>
-        } }
+        }
       </div>
     </div>
 
